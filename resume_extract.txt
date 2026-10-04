@@ -1,0 +1,92 @@
+﻿=== RESUME ===
+GANAPATHI KAKARLA 
+Bangalore, India  |  +91-6303961797  |  kakarlagana18@gmail.com 
+linkedin.com/in/ganapathi-kakarla-ai-datascience  |  github.com/ganapathi-ai  |  credly.com/users/ganapathi-kakarla 
+PROFESSIONAL SUMMARY 
+Data science and AI professional with a clinical healthcare background and hands-on experience across Python, SQL, 
+Power BI, Tableau, deep learning, and generative AI. Proven in healthcare AI and analytics ΓÇö from medical imaging 
+models to clinical survival analysis ΓÇö and equally experienced applying the same skill set to banking, logistics, and retail 
+analytics, with published research spanning both domains. Ready to contribute in a healthcare AI/data science role, or in 
+a broader AI or data role where end-to-end analytics and machine learning expertise can drive measurable, data-
+informed outcomes. 
+TECHNICAL SKILLS 
+Programming & Data: Python, R, SQL, HTML, CSS  ΓÇó  Excel  ΓÇó  PostgreSQL, MongoDB, Cassandra  ΓÇó  Power BI, Tableau 
+ML & Deep Learning: Regression, Classification, Clustering, Time Series Forecasting, Survival Analysis  ΓÇó  TensorFlow, 
+PyTorch, Keras 
+GenAI & MLOps: RAG, LangChain, LangGraph, CrewAI, AutoGen, BeeAI, LlamaIndex, MCP, Vector Databases, Hugging 
+Face  ΓÇó  Streamlit, Gradio, Docker, Weights & Biases, GitHub, CI/CD 
+Tools & Other: Jupyter, Google Colab, VS Code, Anaconda  ΓÇó  Figma, Canva  ΓÇó  Data Annotation (image captioning, 
+masking, video shot correction) 
+EXPERIENCE 
+Data Science Intern, Unified Mentor (Remote) 
+Jan 2026 ΓÇô Jun 2026 
+ΓùÅ 
+Care Transition Analytics ΓÇö Delivered a strategic analysis of UAC care transition bottlenecks, identifying 
+interventions projected to reduce average stay length by 30% and increase discharge rates by 50%, by analyzing 
+720 days of operational data to engineer 30 novel efficiency KPIs and build an interactive Streamlit dashboard. 
+ΓùÅ 
+Product Optimization (Afficionado Coffee Roasters) ΓÇö Uncovered that 79% of revenue is driven by 42 top-
+performing SKUs, by applying Pareto classification and efficiency scoring on transactional data using Python and 
+Pandas. 
+ΓùÅ 
+ECB Customer Retention Analytics ΓÇö Developed a predictive retention framework identifying key churn drivers 
+(up to 30.5% risk) across 10,000 European banking records, by engineering a 59-feature data pipeline and 
+custom metrics like the Relationship Strength Index (RSI). 
+ΓùÅ 
+APL Logistics Profitability Dashboard ΓÇö Built a full-stack dashboard processing 180,519 supply chain records 
+into a 79-column analytical dataset, by creating an automated data transformation pipeline in Python and 
+Streamlit. 
+LLM Post-Training Intern (RLHF), Ethara.AI, Gurugram (Remote) 
+Feb 2026 ΓÇô May 2026 
+ΓùÅ 
+Completed 15,000+ multimodal evaluation and annotation tasks across text, image, speech-to-text, and video, 
+achieving an average platform quality score of 3.5/4 on a 1ΓÇô4 reviewer scale. 
+ΓùÅ 
+Evaluated frontier LLM outputs via head-to-head comparisons on structured rubrics (factual accuracy, instruction 
+following, visual quality, speech attributes) to generate RLHF preference signals. 
+ΓùÅ 
+Executed ultra-dense captioning, anatomical perception labelling, 5-step chain-of-thought traces, and frame-
+level video segmentation, iteratively applying quality-reviewer feedback; skills transfer directly to clinical AI 
+validation and medical data curation. 
+Cardiovascular Technical Intern, KIMS Hospitals, Srikakulam 
+Apr 2024 ΓÇô Apr 2025 
+ΓùÅ 
+Assisted and monitored 1,000+ echocardiograms, hundreds of ECG/TMT procedures, and 50+ Holter 
+assessments to support accurate cardiovascular diagnoses and patient care. 
+ΓùÅ 
+Contributed to 200+ cardiac catheterization procedures over 12 months, ensuring patient safety and clinical 
+workflow efficiency; this clinical expertise now informs my healthcare data projects. 
+ 
+ 
+PROJECTS 
+ΓùÅ 
+Diabetic Foot Ulcer Image Segmentation ΓÇö Achieved highly efficient CPU inference for a diabetic foot ulcer 
+segmentation model, reducing model size by ~90% (300MB ΓåÆ 30MB), by converting a PyTorch ResNet-34 U-Net 
+model to ONNX Runtime and deploying via a Flask REST API. 
+ΓùÅ 
+Employee Burnout Prediction System ΓÇö Architected an end-to-end employee burnout prediction system 
+achieving 98.89% accuracy and <50ms latency, by deploying a Random Forest model via FastAPI and Docker with 
+automated GitHub Actions CI/CD. 
+ΓùÅ 
+D-Tuning ΓÇö Autonomous Research Agent ΓÇö Developed an autonomous research agent, measured by the 
+seamless parsing of 8 diverse file formats (PDF, DOCX, XLSX) and the generation of 4-6 dynamic data charts per 
+query with zero missing citations, by integrating a RAG pipeline that utilizes LangGraph to dynamically route 
+context between ChromaDB and real-time Tavily web search. 
+ΓùÅ 
+Survival Analysis of Chlorhexidine for VAP Prevention ΓÇö Evaluated the clinical efficacy of 0.20% vs. 0.12% 
+chlorhexidine for VAP prevention in 106 mechanically ventilated ICU patients by quantifying treatment effects 
+and hazard ratios for 8 VAP events, developing a dynamic data pipeline and dashboard using Python, Plotly, and 
+lifelines. 
+ΓùÅ 
+Elective Hip Replacement Inpatient Stays, New York State ΓÇö Developed a healthcare analytics Power BI 
+dashboard enabling comparative analysis of 27,000 discharges across 151 hospitals with a $20.99K average cost 
+per stay, by visualizing key influencers of length of stay and financial variance. 
+ΓùÅ 
+EchoLens ΓÇö AI-Assisted Echocardiogram Reporting ΓÇö Spearheaded UX research and high-fidelity prototyping of 
+EchoLens, an AI-assisted echocardiogram reporting tool targeting a 50% reduction in reporting time and a 90% 
+projected user adoption rate, by translating clinical pain points into a 6-step persona-driven design with 
+automated ASE-standard validation. 
+ΓùÅ 
+NSE Stock Price Forecasting & Time Series Analysis ΓÇö Engineered an end-to-end time-series forecasting web 
+app analyzing 5+ years of live data for 50+ NSE stocks alongside static sales datasets, achieving sub-2-second 
+processing latency by integrating Facebook Prophet, Pandas, and the Yahoo 

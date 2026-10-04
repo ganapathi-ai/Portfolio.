@@ -1,0 +1,125 @@
+﻿AI-Assisted Echocardiogram Reporting  
+User Research Cap Stone project 
+ 
+Project Contributors: 
+Ganapathi Kakarla (PGDM/AIDS/25-27/018) 
+Renuka Prasanthi D (PGDM/AIDS/25-27/015) 
+Praharshita Devi K (PGDM/AIDS/25-27/019) 
+Under the guidance of: 
+Dr. Akash Prabhune, Course Coordinator, Associate Professor and Lead ADMIRE 
+Institute of Health Management Research, Bangalore. 
+ 
+Table of Contents  
+1. Product details 
+2. User Stories 
+3. User Personas  
+4. Storyboarding  
+5. Wireframe using FigmaAI 
+6. Figma Prototype (Manual) 
+7. Conclusion 
+ 
+ 
+1.PRODUCT DETAILS
+ 
+a. Product Idea 
+AI-Assisted Echocardiogram Reporting (Echolens) is an intelligent 
+reporting support system designed for cardiac technologists who 
+handle high volumes of echocardiography scans daily. 
+The tool leverages artificial intelligence to automatically analyze 
+echocardiogram data, verify measurements, and generate preliminary 
+structured reports that technologists can edit and finalize before 
+cardiologist review. 
+By reducing manual typing, measurement transfer errors, and repetitive 
+formatting, Echolens aims to: 
+ΓÇó Save time per report, 
+ΓÇó Standardize findings across users, and 
+ΓÇó Enhance measurement accuracy and reporting consistency. 
+The system integrates with hospital EMR infrastructure and follows 
+standard ASE (American Society of Echocardiography) guidelines. 
+Core Functional Goals: 
+ΓÇó AI-based extraction of cardiac measurements (LV, RV, valves, etc.) 
+ΓÇó Auto-filled draft reports ready for manual verification 
+ΓÇó Editable AI-generated text and measurements 
+ΓÇó Structured templates for different reporting styles 
+ΓÇó Secure data handling with DPDPA/ HIPAA/NABH compliance 
+Echolens is built to serve cardiac technologists primarily, while indirectly 
+helping cardiologists by reducing turnaround time and improving 
+report reliability. 
+ 
+b. Research Method Chosen: Structured Online Survey 
+Due to the limited availability of cardiologists for interviews and the 
+remote feasibility of data collection, a structured online survey was 
+selected as the sole research method. 
+The survey allowed efficient collection of quantitative data 
+(percentages, time metrics) and qualitative insights (opinions, open-
+ended feedback) from cardiac technologists across various institutions. 
+Justification for Method 
+ΓÇó Enables data gathering from multiple participants without 
+requiring appointments. 
+ΓÇó Convenient for hospital staff with limited free time. 
+ΓÇó Allows both numerical analysis (for feature prioritization) and 
+thematic extraction (for design insights). 
+ΓÇó Cost-effective and suitable for early-stage product validation. 
+Survey Distribution 
+ΓÇó Platform: Google Forms & phone calling 
+ΓÇó Duration: 10-20minutes per participant 
+ΓÇó Participants: 5 cardiac technologists (mix of junior, senior echo 
+technologist) 
+ΓÇó Data collection period: One week 
+ΓÇó Consent: Digital consent was obtained on the first question 
+screen. 
+ 
+c. Objectives of User Research 
+The research aimed to explore the current workflow of echo reporting, 
+the challenges faced during report preparation, and the acceptance 
+level of AI integration. 
+Specific Objectives: 
+1. Understand how technologists currently generate echocardiogram 
+reports. 
+2. Measure the time, effort, and difficulties associated with manual 
+reporting. 
+3. Identify areas where AI could improve speed and consistency. 
+4. Evaluate comfort level, trust factors, and privacy concerns with AI 
+tools. 
+5. Collect ranked feature preferences to guide interface design and 
+prototyping. 
+ 
+ 
+ 
+ 
+d. Survey Design and Structure 
+The structured survey contained a mix of multiple-choice, ranking, 
+Likert-scale, and open-ended questions across five sections. 
+Section 1: Professional Background 
+1. Current Role: 
+ΓÿÉ Junior Cardiac Technologist ΓÿÉ Senior Cardiac Technologist ΓÿÉ 
+Sonographer ΓÿÉ Other 
+2. Years of Experience: 
+ΓÿÉ 0ΓÇô2 ΓÿÉ 3ΓÇô5 ΓÿÉ 6ΓÇô10 ΓÿÉ More than 10 
+3. Average Number of Echocardiograms per Day: 
+ΓÿÉ 1ΓÇô30 ΓÿÉ 30ΓÇô60 ΓÿÉ More than 60 
+Section 2: Workflow and Time Analysis 
+4. Report Generation Method: 
+ΓÿÉ Manual typing (Word/Excel) ΓÿÉ Hospital software ΓÿÉ 
+Equipment-generated semi-auto report ΓÿÉ Other 
+5. Average Time to Complete One Report (excluding scanning): 
+ΓÿÉ <5 min ΓÿÉ 5ΓÇô10 min ΓÿÉ 10ΓÇô20 min ΓÿÉ >20 min 
+6. Most Time-Consuming Steps (Select all): 
+ΓÿÉ Typing measurements ΓÿÉ Writing impressions ΓÿÉ Formatting 
+ΓÿÉ Cross-checking accuracy ΓÿÉ Other 
+Section 3: Challenges and Measurement Accuracy 
+7. Describe one situation where the echo machine gave a clearly 
+wrong measurement ΓÇö what did you do? (Open-ended) 
+8. What difficulties do you face while creating reports? (Open-
+ended) 
+Section 4: Technology Exposure and AI Perception 
+9. Have you used any AI-assisted tools in any medical setting? 
+ΓÿÉ Yes ΓÿÉ No 
+10. 
+Comfort Level with AI-Generated Draft Reports: 
+Likert scale (1 = Very Uncomfortable, 5 = Very Comfortable) 
+11. 
+Trust-Building Features (Select Top 3): 
+ΓÿÉ AI measurement verification ΓÿÉ Editable reports ΓÿÉ Visual 
+overlays 
+ΓÿÉ Confidence score fo

@@ -1,0 +1,68 @@
+﻿=== Certifications/Professional_certifications/Coursera 0NOON7UPCO2Z.pdf ===
+7 Courses
+Foundations of Data Science
+Go Beyond the Numbers:
+Translate Data into Insights
+The Power of Statistics
+Regression Analysis: Simplify
+Complex Data Relationships
+The Nuts and Bolts of Machine
+Learning
+Google Advanced Data
+Analytics Capstone
+Accelerate Your Job Search with
+AI
+Amanda Brophy
+Global Director of
+---
+=== Certifications/Professional_certifications/Coursera DYNZ1CYS68UY.pdf ===
+7 Courses
+Generative AI and LLMs: Architecture and
+Data Preparation
+Gen AI Foundational Models for NLP &
+Language Understanding
+Generative AI Language Modeling with
+Transformers
+Generative AI Engineering and Fine-
+Tuning Transformers
+Generative AI Advanced Fine-Tuning for
+LLMs
+Fundamentals of AI Agents Using RAG
+and LangChain
+Project: Generative AI Applications with
+RAG and LangChain
+---
+=== Certifications/Professional_certifications/Coursera JMLKU4VK5VT0.pdf ===
+13 Courses
+Rav Ahuja
+AI & Data Science
+Program Director
+IBM Skills Network
+Machine Learning with Python
+Introduction to Deep Learning &
+Neural Networks with Keras
+Deep Learning with Keras and
+Tensor├¡ow
+Introduction to Neural Networks
+and PyTorch
+Deep Learning with PyTorch
+AI Capstone Project with Deep
+Learning
+---
+=== Certifications/Professional_certifications/Coursera WCZFI3NHBGQ7.pdf ===
+5 Courses
+Introduction to Deep Learning
+& Neural Networks with Keras
+Deep Learning with Keras and
+Tensor├¡ow
+Introduction to Neural
+Networks and PyTorch
+Deep Learning with PyTorch
+AI Capstone Project with Deep
+Learning
+Alex Aklson, Jeremy
+Nilmeier, Joseph
+Santarcangelo
+Ricky Shi, Romeo
+Kienzler, Samaya
+---
