@@ -4,6 +4,7 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import { Mail, Copy, Check, Lock } from "lucide-react";
 import { CAREER_HIGHLIGHTS, PROFILE } from "@/data/portfolio";
+import { asset } from "@/lib/assets";
 
 export default function ResumeRequestSection() {
   const [copied, setCopied] = useState(false);
@@ -34,7 +35,7 @@ export default function ResumeRequestSection() {
       >
         <div className="relative bg-[#130829] text-white p-8 sm:p-12 border-b border-white/10 overflow-hidden">
           <img
-            src="/assets/images/unique/layer_vault_desk.jpg"
+            src={asset("/assets/images/unique/layer_vault_desk.jpg")}
             alt=""
             className="absolute inset-0 w-full h-full object-cover opacity-20 pointer-events-none"
           />

@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { Award, ExternalLink } from "lucide-react";
 import { PRO_CERTS, CERT_GROUPS, PROFILE } from "@/data/portfolio";
+import { asset } from "@/lib/assets";
 
 export default function CertificationsSection() {
   return (
@@ -41,7 +42,7 @@ export default function CertificationsSection() {
             className="relative glass-layer rounded-xl p-5 flex flex-col border-t-2 border-t-[#EC4899] overflow-hidden"
           >
             <img
-              src="/assets/images/unique/layer_academic_glow.jpg"
+              src={asset("/assets/images/unique/layer_academic_glow.jpg")}
               alt=""
               className="absolute inset-0 w-full h-full object-cover opacity-[0.08] pointer-events-none"
             />
@@ -56,7 +57,7 @@ export default function CertificationsSection() {
               <p className="text-xs text-[#5B4580] mt-auto pt-2">{cert.detail}</p>
               {cert.link && (
                 <a
-                  href={cert.link}
+                  href={asset(cert.link)}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1 font-mono text-xs font-medium text-[#9D174D] mt-3 hover:text-[#130829] transition-colors"
@@ -82,7 +83,7 @@ export default function CertificationsSection() {
             {group.image && (
               <div className="h-28 overflow-hidden relative bg-[#130829] border-b border-[#130829]/10">
                 <img
-                  src={group.image}
+                  src={asset(group.image)}
                   alt={group.label}
                   className="w-full h-full object-cover"
                   loading="lazy"
@@ -111,7 +112,7 @@ export default function CertificationsSection() {
                   )}
                   {item.link && (
                     <a
-                      href={item.link}
+                      href={asset(item.link)}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="shrink-0 p-1.5 rounded bg-[#130829]/[0.06] text-[#9D174D] hover:bg-[#EC4899] hover:text-white transition-colors"

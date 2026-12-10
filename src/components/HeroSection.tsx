@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { Mail, Phone, MapPin } from "lucide-react";
 import { PROFILE, SKILLS, EDUCATION, ACHIEVEMENTS } from "@/data/portfolio";
+import { asset } from "@/lib/assets";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 16 },
@@ -100,7 +101,7 @@ export default function HeroSection() {
 
               <div className="relative overflow-hidden rounded-2xl">
                 <img
-                  src={PROFILE.photo}
+                  src={asset(PROFILE.photo)}
                   alt={PROFILE.name}
                   className="w-full h-[350px] sm:h-[380px] object-cover object-top saturate-[0.94] [mask-image:radial-gradient(ellipse_88%_90%_at_50%_46%,black_58%,transparent_98%)] [-webkit-mask-image:radial-gradient(ellipse_88%_90%_at_50%_46%,black_58%,transparent_98%)]"
                 />
@@ -147,7 +148,7 @@ export default function HeroSection() {
             >
               {skill.bg && (
                 <img
-                  src={skill.bg}
+                  src={asset(skill.bg)}
                   alt=""
                   className="absolute inset-0 w-full h-full object-cover opacity-[0.14] group-hover:opacity-[0.20] transition-opacity duration-500 pointer-events-none"
                 />

@@ -6,6 +6,9 @@
   --electric-purple: #130829;
   --neo-magenta: #EC4899;
   --soft-lavender: #ECE7F6;
+  --font-inter: 'Inter', sans-serif;
+  --font-jakarta: 'Plus Jakarta Sans', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
 }
 
 html {

@@ -4,6 +4,7 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ExternalLink } from "lucide-react";
 import { PROJECTS } from "@/data/portfolio";
+import { asset } from "@/lib/assets";
 
 const FILTERS = [
   { id: "all", label: "All" },
@@ -81,7 +82,7 @@ export default function ProjectsSection() {
               <div className="relative aspect-video overflow-hidden bg-[#130829] border-b border-[#130829]/10">
                 {proj.image && (
                   <img
-                    src={proj.image}
+                    src={asset(proj.image)}
                     alt={proj.title}
                     className="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500"
                     loading="lazy"

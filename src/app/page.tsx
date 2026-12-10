@@ -11,6 +11,7 @@ import ResearchSection from "@/components/ResearchSection";
 import CertificationsSection from "@/components/CertificationsSection";
 import Footer from "@/components/Footer";
 import { SectionId } from "@/data/portfolio";
+import { asset } from "@/lib/assets";
 
 const SECTION_BACKGROUNDS: Record<
   SectionId,
@@ -67,7 +68,7 @@ export default function HomePage() {
             className="absolute inset-0"
           >
             <img
-              src={currentBg.src}
+              src={asset(currentBg.src)}
               alt=""
               className="w-full h-full object-cover object-center"
             />

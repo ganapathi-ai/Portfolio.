@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { Briefcase, MapPin, Calendar } from "lucide-react";
 import { INTERNSHIPS } from "@/data/portfolio";
+import { asset } from "@/lib/assets";
 
 export default function InternshipsSection() {
   return (
@@ -31,7 +32,7 @@ export default function InternshipsSection() {
             {intern.image && (
               <div className="relative min-h-[170px] lg:min-h-full overflow-hidden bg-[#130829] border-b lg:border-b-0 lg:border-r border-[#130829]/10">
                 <img
-                  src={intern.image}
+                  src={asset(intern.image)}
                   alt={intern.org}
                   className="w-full h-full object-cover"
                   loading="lazy"

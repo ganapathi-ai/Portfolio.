@@ -3,6 +3,7 @@
 import { motion } from "framer-motion";
 import { BookOpen, ExternalLink } from "lucide-react";
 import { RESEARCH_PAPERS, PROFILE } from "@/data/portfolio";
+import { asset } from "@/lib/assets";
 
 export default function ResearchSection() {
   return (
@@ -10,7 +11,7 @@ export default function ResearchSection() {
       <div className="grid grid-cols-1 lg:grid-cols-[320px_1fr] gap-6 items-start">
         <div className="relative rounded-xl bg-[#130829]/92 backdrop-blur-md text-white p-6 border border-white/15 lg:sticky lg:top-24 overflow-hidden">
           <img
-            src="/assets/images/bg_research.jpg"
+            src={asset("/assets/images/bg_research.jpg")}
             alt=""
             className="absolute inset-0 w-full h-full object-cover opacity-20 pointer-events-none"
           />
