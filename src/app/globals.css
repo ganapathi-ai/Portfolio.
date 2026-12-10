@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --electric-purple: #130829;
+  --neo-magenta: #EC4899;
+  --soft-lavender: #ECE7F6;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--electric-purple);
+  color: #130829;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer utilities {
+  /* Clean, restrained editorial card surface with 1px hairline border */
+  .glass-layer {
+    background: rgba(238, 233, 248, 0.90);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(19, 8, 41, 0.10);
+    box-shadow: 0 4px 20px rgba(19, 8, 41, 0.08);
+  }
+
+  .glass-layer-strong {
+    background: rgba(238, 233, 248, 0.94);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(19, 8, 41, 0.12);
+    box-shadow: 0 10px 30px rgba(19, 8, 41, 0.12);
+  }
+
+  .text-gradient-arctic {
+    background: linear-gradient(120deg, #F472B6 0%, #EC4899 50%, #C084FC 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}

@@ -138,4 +138,24 @@
     observer.observe(el);
   });
 
+  // ─── RESUME EMAIL COPY ───────────────────────────────────
+  const copyEmailBtn = document.getElementById('copy-resume-email-btn');
+  const copyFeedback = document.getElementById('copy-resume-feedback');
+  if (copyEmailBtn && copyFeedback) {
+    copyEmailBtn.addEventListener('click', async () => {
+      const email = copyEmailBtn.dataset.email || 'kakarlagana18@gmail.com';
+      try {
+        await navigator.clipboard.writeText(email);
+        copyEmailBtn.textContent = 'Email Copied ✓';
+        copyFeedback.textContent = 'Copied ' + email + ' to your clipboard.';
+        setTimeout(() => {
+          copyEmailBtn.textContent = 'Copy ' + email;
+          copyFeedback.textContent = 'Direct response typically within 24 hours.';
+        }, 2600);
+      } catch (err) {
+        window.location.href = 'mailto:' + email;
+      }
+    });
+  }
+
 })();

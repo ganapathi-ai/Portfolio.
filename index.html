@@ -14,6 +14,12 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <!-- ===== FIXED SPLIT-CONTRAST BACKGROUND (CONTENT SCROLLS OVER) ===== -->
+  <div class="site-bg-canvas" aria-hidden="true">
+    <img src="assets/images/portfolio_bg_split.png" alt="" class="site-bg-img" />
+    <div class="site-bg-scrim"></div>
+  </div>
+
 
   <!-- ===== NAVIGATION ===== -->
   <header class="site-header" id="site-header">
@@ -50,7 +56,7 @@
           <div class="about-hero-text">
             <div class="hero-label">Portfolio</div>
             <h1 class="hero-title">Data Scientist<br/>&amp; AI Engineer</h1>
-            <p class="hero-subtitle">Healthcare AI � Product Management � Business Development</p>
+            <p class="hero-subtitle">Healthcare AI · Product Management · Business Development</p>
             <p class="hero-bio">
               Cardiovascular-technology-to-AI practitioner bridging clinical diagnostics, modern data science, product management, and business development.
               I build end-to-end ML systems, deploy generative AI pipelines, and publish peer-reviewed research across healthcare analytics, banking, logistics, and retail domains.
@@ -293,11 +299,28 @@
       <div class="page-header">
         <span class="section-eyebrow">Career Document</span>
         <h1 class="page-title">Resume</h1>
-        <p class="page-subtitle">Full professional resume for recruiter review</p>
+        <p class="page-subtitle">Available privately upon email request — career highlights below</p>
       </div>
-      <!-- Inline PDF Viewer -->
-      <div class="pdf-viewer-frame">
-        <iframe src="Resume/Ganapathi_Kakarla_Resume_28_09_2026.pdf#toolbar=0&navpanes=0&scrollbar=1" title="Ganapathi Kakarla Resume" id="resume-iframe"></iframe>
+      <!-- Resume Request Card (Resume hidden; available via email request) -->
+      <div class="resume-request-card" id="resume-request-card">
+        <div class="resume-request-glow" aria-hidden="true"></div>
+        <div class="resume-request-content">
+          <span class="resume-status-pill">Available Upon Request</span>
+          <h2 class="resume-request-title">Request My Resume via Email</h2>
+          <p class="resume-request-desc">
+            My full resume PDF is currently shared privately upon request. Send a quick email with your name, organization, or role and I will reply promptly with the latest copy.
+          </p>
+          <div class="resume-request-actions">
+            <a href="mailto:kakarlagana18@gmail.com?subject=Resume%20Request%20%E2%80%94%20Ganapathi%20Kakarla&body=Hi%20Ganapathi%2C%0A%0AI%20would%20like%20to%20request%20a%20copy%20of%20your%20latest%20resume.%0A%0AName%3A%20%0ACompany%20%2F%20Role%3A%20" class="btn-primary-cobalt" id="request-resume-email-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              Request Resume by Email
+            </a>
+            <button type="button" class="btn-secondary-coral" id="copy-resume-email-btn" data-email="kakarlagana18@gmail.com">
+              Copy kakarlagana18@gmail.com
+            </button>
+          </div>
+          <p class="resume-request-note" id="copy-resume-feedback">Direct response typically within 24 hours.</p>
+        </div>
       </div>
 
       <!-- Quick Highlights -->
@@ -361,7 +384,7 @@
           <div class="project-thumb">
             <img src="assets/images/diabetic_ulcer_segmentation_1791093297908.jpg" alt="Diabetic Foot Ulcer Segmentation" loading="lazy" />
             <div class="project-thumb-overlay">
-              <a href="https://image-segmentation-h4pz.onrender.com/" target="_blank" rel="noopener" class="thumb-link" id="link-dfu">Live App ?</a>
+              <a href="https://image-segmentation-h4pz.onrender.com/" target="_blank" rel="noopener" class="thumb-link" id="link-dfu">Live App →</a>
             </div>
           </div>
           <div class="project-body">
@@ -384,7 +407,7 @@
           <div class="project-thumb">
             <img src="assets/images/burnout_prediction_app_1791093240888.jpg" alt="Employee Burnout Prediction" loading="lazy" />
             <div class="project-thumb-overlay">
-              <a href="https://burnout-frontend-yhs7.onrender.com/" target="_blank" rel="noopener" class="thumb-link" id="link-burnout">Live App ?</a>
+              <a href="https://burnout-frontend-yhs7.onrender.com/" target="_blank" rel="noopener" class="thumb-link" id="link-burnout">Live App →</a>
             </div>
           </div>
           <div class="project-body">
@@ -407,7 +430,7 @@
           <div class="project-thumb">
             <img src="assets/images/dtuning_research_agent_1791093334559.jpg" alt="D-Tuning Research Agent" loading="lazy" />
             <div class="project-thumb-overlay">
-              <a href="https://research-ai-app.onrender.com/" target="_blank" rel="noopener" class="thumb-link" id="link-dtuning">Live App ?</a>
+              <a href="https://research-ai-app.onrender.com/" target="_blank" rel="noopener" class="thumb-link" id="link-dtuning">Live App →</a>
             </div>
           </div>
           <div class="project-body">
@@ -430,7 +453,7 @@
           <div class="project-thumb">
             <img src="assets/images/uac_care_analytics_1791093173097.jpg" alt="UAC Care Transition Analytics" loading="lazy" />
             <div class="project-thumb-overlay">
-              <a href="https://8i5vyrreizmflm8xuo3prg.streamlit.app/" target="_blank" rel="noopener" class="thumb-link" id="link-uac">Live App ?</a>
+              <a href="https://8i5vyrreizmflm8xuo3prg.streamlit.app/" target="_blank" rel="noopener" class="thumb-link" id="link-uac">Live App →</a>
             </div>
           </div>
           <div class="project-body">
@@ -453,7 +476,7 @@
           <div class="project-thumb">
             <img src="assets/images/vap_survival_analysis_1791093200196.jpg" alt="VAP Survival Analysis" loading="lazy" />
             <div class="project-thumb-overlay">
-              <a href="mailto:kakarlagana18@gmail.com?subject=Request Access to Live Link: Chlorhexidine VAP Prevention" target="_blank" rel="noopener" class="thumb-link" id="link-vap">Request Live Link ?</a>
+              <a href="mailto:kakarlagana18@gmail.com?subject=Request Access to Live Link: Chlorhexidine VAP Prevention" target="_blank" rel="noopener" class="thumb-link" id="link-vap">Request Live Link →</a>
             </div>
           </div>
           <div class="project-body">
@@ -476,7 +499,7 @@
           <div class="project-thumb">
             <img src="assets/images/ecb_retention_dashboard_1791093227583.jpg" alt="ECB Customer Retention" loading="lazy" />
             <div class="project-thumb-overlay">
-              <a href="https://ecbretentionstrategy-jkrax3dudprjzsdounkqlj.streamlit.app/" target="_blank" rel="noopener" class="thumb-link" id="link-ecb">Live App ?</a>
+              <a href="https://ecbretentionstrategy-jkrax3dudprjzsdounkqlj.streamlit.app/" target="_blank" rel="noopener" class="thumb-link" id="link-ecb">Live App →</a>
             </div>
           </div>
           <div class="project-body">
@@ -499,7 +522,7 @@
           <div class="project-thumb">
             <img src="assets/images/apl_logistics_dashboard_1791093187146.jpg" alt="APL Logistics Dashboard" loading="lazy" />
             <div class="project-thumb-overlay">
-              <a href="https://apllogistics-j9ddnumcoteq47whr93vrs.streamlit.app/" target="_blank" rel="noopener" class="thumb-link" id="link-apl">Live App ?</a>
+              <a href="https://apllogistics-j9ddnumcoteq47whr93vrs.streamlit.app/" target="_blank" rel="noopener" class="thumb-link" id="link-apl">Live App →</a>
             </div>
           </div>
           <div class="project-body">
@@ -522,7 +545,7 @@
           <div class="project-thumb">
             <img src="assets/images/coffee_product_optimization_1791093252431.jpg" alt="Coffee Product Optimization" loading="lazy" />
             <div class="project-thumb-overlay">
-              <a href="https://appuctoptimization-revenuecontributionanalysis-nhqbqraqwc2vsug.streamlit.app/" target="_blank" rel="noopener" class="thumb-link" id="link-coffee">Live App ?</a>
+              <a href="https://appuctoptimization-revenuecontributionanalysis-nhqbqraqwc2vsug.streamlit.app/" target="_blank" rel="noopener" class="thumb-link" id="link-coffee">Live App →</a>
             </div>
           </div>
           <div class="project-body">
@@ -545,7 +568,7 @@
           <div class="project-thumb">
             <img src="assets/images/stock_forecasting_app_1791093284867.jpg" alt="NSE Stock Forecasting" loading="lazy" />
             <div class="project-thumb-overlay">
-              <a href="mailto:kakarlagana18@gmail.com?subject=Request Access to Live Link: NSE Stock Forecasting" target="_blank" rel="noopener" class="thumb-link" id="link-stock">Request Live Link ?</a>
+              <a href="mailto:kakarlagana18@gmail.com?subject=Request Access to Live Link: NSE Stock Forecasting" target="_blank" rel="noopener" class="thumb-link" id="link-stock">Request Live Link →</a>
             </div>
           </div>
           <div class="project-body">
@@ -602,7 +625,7 @@
               <button class="pbi-dot" data-idx="3" id="pbi-dot-3"></button>
             </div>
             <div class="project-thumb-overlay">
-              <a href="mailto:kakarlagana18@gmail.com?subject=Request Access to Live Link: Elective Hip Replacement Dashboard" target="_blank" rel="noopener" class="thumb-link" id="link-hip">Request Live Link ?</a>
+              <a href="mailto:kakarlagana18@gmail.com?subject=Request Access to Live Link: Elective Hip Replacement Dashboard" target="_blank" rel="noopener" class="thumb-link" id="link-hip">Request Live Link →</a>
             </div>
           </div>
           <div class="project-body">
@@ -767,8 +790,8 @@
             <div class="intern-org-logo kh-logo">KS</div>
             <div class="intern-header-text">
               <h2 class="intern-role">Cardiovascular Technical Trainee</h2>
-              <div class="intern-org">KIMS-Sunshine Hospitals &nbsp;�&nbsp; Hyderabad, India</div>
-              <div class="intern-period">Oct 2023 � Dec 2023</div>
+              <div class="intern-org">KIMS-Sunshine Hospitals &nbsp;·&nbsp; Hyderabad, India</div>
+              <div class="intern-period">Oct 2023 · Dec 2023</div>
             </div>
             <span class="intern-badge clinical-badge">Clinical</span>
           </div>
