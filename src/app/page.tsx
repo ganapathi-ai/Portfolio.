@@ -86,9 +86,9 @@ export default function HomePage() {
           className="absolute bottom-0 left-0 right-0 h-[48vh] bg-gradient-to-t from-[#E9D5FF]/55 via-[#FBCFE8]/25 to-transparent"
         />
 
-        {/* Single Cone-Shaped Natural Sunlight Shaft Shifted Rightward from Top */}
+        {/* Single Cone-Shaped Natural Sunlight Shaft Shifted Rightward from Top (with subtle warm yellow-gold complement) */}
         <div
-          className="absolute -top-12 left-[14vw] w-[76vw] h-[105vh] bg-gradient-to-br from-white/25 via-pink-200/15 to-transparent blur-2xl"
+          className="absolute -top-12 left-[14vw] w-[76vw] h-[105vh] bg-gradient-to-br from-white/24 via-amber-200/12 to-transparent blur-2xl"
           style={{ clipPath: "polygon(8% 0%, 22% 0%, 94% 100%, 38% 100%)" }}
         />
       </div>

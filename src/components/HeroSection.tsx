@@ -2,8 +2,10 @@
 
 import { motion } from "framer-motion";
 import { Mail, Phone, MapPin } from "lucide-react";
-import { PROFILE, SKILLS, EDUCATION, ACHIEVEMENTS } from "@/data/portfolio";
+import { PROFILE, EDUCATION, ACHIEVEMENTS } from "@/data/portfolio";
 import { asset } from "@/lib/assets";
+import Skills3DShowcase from "@/components/Skills3DShowcase";
+import TextReveal from "@/components/TextReveal";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 16 },
@@ -25,33 +27,43 @@ export default function HeroSection() {
       >
         <div className="grid grid-cols-1 lg:grid-cols-[1.25fr_0.75fr] gap-12 items-center">
           <div>
-            <motion.p
-              variants={fadeUp}
-              className="font-mono text-xs uppercase tracking-[0.18em] text-pink-300/90 mb-4"
-            >
-              Portfolio · Bangalore, India
-            </motion.p>
+            <TextReveal
+              text="Portfolio · Bangalore, India"
+              variant="letter-focus"
+              as="p"
+              className="font-mono text-xs uppercase tracking-[0.18em] text-[#FDE047]/90 mb-4"
+            />
 
-            <motion.h1
-              variants={fadeUp}
+            <TextReveal
+              text="Ganapathi Kakarla"
+              variant="hero-3d-cascade"
+              as="h1"
               className="font-heading font-bold text-4xl sm:text-5xl lg:text-[3.4rem] leading-[1.08] tracking-tight text-white mb-4"
-            >
-              Ganapathi <span className="text-gradient-arctic">Kakarla</span>
-            </motion.h1>
+            />
 
-            <motion.p
-              variants={fadeUp}
-              className="text-sm sm:text-base font-medium text-purple-100/90 mb-4"
-            >
-              {PROFILE.subtitle}
-            </motion.p>
+            <div className="mb-4">
+              <TextReveal
+                text={PROFILE.subtitle}
+                variant="mask-skew-up"
+                as="p"
+                delay={0.42}
+                className="text-sm sm:text-base font-medium text-purple-100/95"
+              />
+              <motion.div
+                initial={{ scaleX: 0, opacity: 0 }}
+                animate={{ scaleX: 1, opacity: 1 }}
+                transition={{ duration: 0.8, delay: 0.75, ease: [0.22, 1, 0.36, 1] }}
+                className="mt-2 h-[1.5px] w-48 origin-left bg-gradient-to-r from-[#FDE047] via-[#EC4899] to-transparent"
+              />
+            </div>
 
-            <motion.p
-              variants={fadeUp}
-              className="text-purple-100/80 text-sm sm:text-base leading-relaxed max-w-xl mb-7"
-            >
-              {PROFILE.bio}
-            </motion.p>
+            <TextReveal
+              text={PROFILE.bio}
+              variant="curtain-wipe"
+              as="p"
+              delay={0.65}
+              className="text-purple-100/85 text-sm sm:text-base leading-relaxed max-w-xl mb-7"
+            />
 
             <motion.div
               variants={fadeUp}
@@ -121,108 +133,108 @@ export default function HeroSection() {
         </div>
       </motion.div>
 
-      {/* Lower Section: Hairline Editorial Bento */}
-      <div className="mt-12">
-        <div className="mb-6 flex items-baseline justify-between border-b border-white/15 pb-3">
-          <div>
-            <span className="font-mono text-[11px] uppercase tracking-[0.16em] text-pink-300">
-              01 · Capabilities
-            </span>
-            <h2 className="font-heading font-semibold text-xl sm:text-2xl text-white mt-0.5">
-              Technical &amp; Domain Stack
-            </h2>
-          </div>
-        </div>
+      {/* Lower Section: Interactive 3D Circular & Spiral Skills Simulation */}
+      <Skills3DShowcase />
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
-          {SKILLS.map((skill, idx) => (
-            <motion.div
-              key={skill.title}
-              initial={{ opacity: 0, y: 12 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.35, delay: idx * 0.04 }}
-              className={`relative glass-layer rounded-xl p-5 overflow-hidden group hover:border-[#EC4899]/40 transition-colors ${
-                idx === 0 || idx === SKILLS.length - 1 ? "lg:col-span-2" : ""
-              }`}
-            >
-              {skill.bg && (
-                <img
-                  src={asset(skill.bg)}
-                  alt=""
-                  className="absolute inset-0 w-full h-full object-cover opacity-[0.14] group-hover:opacity-[0.20] transition-opacity duration-500 pointer-events-none"
-                />
-              )}
-              <div className="relative z-10">
-                <h3 className="font-heading font-semibold text-sm sm:text-base text-[#130829] mb-3">
-                  {skill.title}
-                </h3>
-                <div className="flex flex-wrap gap-1.5">
-                  {skill.tags.map((tag) => (
-                    <span
-                      key={tag}
-                      className="px-2.5 py-1 rounded-md text-xs font-mono bg-[#130829]/[0.06] border border-[#130829]/10 text-[#2E1A4D]"
-                    >
-                      {tag}
-                    </span>
-                  ))}
-                </div>
-              </div>
-            </motion.div>
-          ))}
-        </div>
-      </div>
-
-      {/* Education & Achievements — Clean Ledger Split */}
+      {/* Education & Achievements — Rich Deep Purple & Organization-Graded Ledger */}
       <div className="mt-10 grid grid-cols-1 lg:grid-cols-2 gap-5">
         <div className="glass-layer rounded-xl p-6">
-          <div className="flex items-center justify-between border-b border-[#130829]/10 pb-3 mb-4">
-            <h2 className="font-heading font-semibold text-base text-[#130829]">
-              Education
-            </h2>
-            <span className="font-mono text-[11px] uppercase tracking-wider text-[#6B5294]">
+          <div className="flex items-center justify-between border-b border-white/10 pb-3 mb-4">
+            <TextReveal
+              text="Education"
+              variant="split-slide"
+              as="h2"
+              className="font-heading font-semibold text-base text-white"
+            />
+            <span className="font-mono text-[11px] uppercase tracking-wider text-[#FDE047]">
               Academic
             </span>
           </div>
-          <div className="divide-y divide-[#130829]/10">
-            {EDUCATION.map((edu, idx) => (
-              <div key={`${edu.school}-${idx}`} className="py-3 first:pt-0 last:pb-0">
-                <div className="flex items-baseline justify-between gap-2">
-                  <p className="text-sm font-semibold text-[#130829]">
-                    {edu.school}
-                  </p>
-                  <span className="font-mono text-xs text-[#BE185D] shrink-0">
-                    {edu.year}
-                  </span>
-                </div>
-                {edu.degree && (
-                  <p className="text-xs text-[#3B2266] mt-0.5">{edu.degree}</p>
-                )}
-              </div>
-            ))}
+          <div className="space-y-2.5">
+            {EDUCATION.map((edu, idx) => {
+              // Researched institutional color combinations:
+              // 0: IIHMR (Healthcare Teal + Emerald + Gold)
+              // 1: Dr. NTR UHS (Medical Royal Blue + Clinical Crimson + Gold)
+              // 2: Sri Chaitanya (Academic Navy + Saffron Gold)
+              // 3: AP Residential School (Heritage Forest Green + Gold)
+              const eduGradients = [
+                "linear-gradient(125deg, rgba(11,79,108,0.52) 0%, rgba(20,122,94,0.42) 55%, rgba(122,94,24,0.34) 100%)",
+                "linear-gradient(125deg, rgba(16,55,120,0.54) 0%, rgba(110,20,35,0.44) 58%, rgba(130,96,24,0.30) 100%)",
+                "linear-gradient(125deg, rgba(17,42,102,0.52) 0%, rgba(102,60,14,0.40) 100%)",
+                "linear-gradient(125deg, rgba(18,64,42,0.52) 0%, rgba(92,72,18,0.38) 100%)",
+              ];
+              return (
+                <motion.div
+                  key={`${edu.school}-${idx}`}
+                  initial={{ opacity: 0, x: -20, filter: "blur(5px)" }}
+                  whileInView={{ opacity: 1, x: 0, filter: "blur(0px)" }}
+                  viewport={{ once: true, amount: "some" }}
+                  transition={{ duration: 0.9, delay: idx * 0.12, ease: [0.19, 1, 0.22, 1] }}
+                  style={{ background: eduGradients[idx % eduGradients.length] }}
+                  className="px-3.5 py-3 rounded-lg border border-white/15"
+                >
+                  <div className="flex items-baseline justify-between gap-2">
+                    <p className="text-sm font-semibold text-white">
+                      {edu.school}
+                    </p>
+                    <span className="font-mono text-xs text-[#FDE047] shrink-0">
+                      {edu.year}
+                    </span>
+                  </div>
+                  {edu.degree && (
+                    <p className="text-xs text-purple-100/80 mt-0.5">{edu.degree}</p>
+                  )}
+                </motion.div>
+              );
+            })}
           </div>
         </div>
 
         <div className="glass-layer rounded-xl p-6">
-          <div className="flex items-center justify-between border-b border-[#130829]/10 pb-3 mb-4">
-            <h2 className="font-heading font-semibold text-base text-[#130829]">
-              Key Achievements
-            </h2>
-            <span className="font-mono text-[11px] uppercase tracking-wider text-[#6B5294]">
+          <div className="flex items-center justify-between border-b border-white/10 pb-3 mb-4">
+            <TextReveal
+              text="Key Achievements"
+              variant="blur-rise"
+              as="h2"
+              className="font-heading font-semibold text-base text-white"
+            />
+            <span className="font-mono text-[11px] uppercase tracking-wider text-pink-300">
               Highlights
             </span>
           </div>
-          <div className="divide-y divide-[#130829]/10">
-            {ACHIEVEMENTS.map((ach) => (
-              <div key={ach.title} className="py-3 first:pt-0 last:pb-0 flex items-start gap-3">
-                <span className="text-base leading-none mt-0.5">{ach.icon}</span>
-                <div>
-                  <strong className="block text-sm font-semibold text-[#130829]">
-                    {ach.title}
-                  </strong>
-                  <span className="text-xs text-[#3B2266]">{ach.subtitle}</span>
-                </div>
-              </div>
-            ))}
+          <div className="space-y-2.5">
+            {ACHIEVEMENTS.map((ach, idx) => {
+              // Researched achievement domain colors:
+              // 0: IIT Ropar NPTEL (IIT Navy + Gold)
+              // 1: ORCID Researcher (ORCID Lime-Emerald + Slate)
+              // 2: Live ML/AI Deployments (Cloud Cyan + Indigo)
+              // 3: Verified Certifications (Prestige Plum + Magenta-Gold)
+              const achGradients = [
+                "linear-gradient(125deg, rgba(15,44,89,0.56) 0%, rgba(124,90,18,0.40) 100%)",
+                "linear-gradient(125deg, rgba(46,89,24,0.50) 0%, rgba(22,42,56,0.55) 100%)",
+                "linear-gradient(125deg, rgba(14,58,92,0.54) 0%, rgba(43,28,84,0.54) 100%)",
+                "linear-gradient(125deg, rgba(49,22,89,0.54) 0%, rgba(92,22,59,0.48) 100%)",
+              ];
+              return (
+                <motion.div
+                  key={ach.title}
+                  initial={{ opacity: 0, y: 18, filter: "blur(5px)" }}
+                  whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+                  viewport={{ once: true, amount: "some" }}
+                  transition={{ duration: 0.9, delay: idx * 0.12, ease: [0.19, 1, 0.22, 1] }}
+                  style={{ background: achGradients[idx % achGradients.length] }}
+                  className="px-3.5 py-3 rounded-lg border border-white/15 flex items-start gap-3"
+                >
+                  <span className="text-base leading-none mt-0.5">{ach.icon}</span>
+                  <div>
+                    <strong className="block text-sm font-semibold text-white">
+                      {ach.title}
+                    </strong>
+                    <span className="text-xs text-purple-100/80">{ach.subtitle}</span>
+                  </div>
+                </motion.div>
+              );
+            })}
           </div>
         </div>
       </div>

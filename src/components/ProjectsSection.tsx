@@ -5,6 +5,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { ExternalLink } from "lucide-react";
 import { PROJECTS } from "@/data/portfolio";
 import { asset } from "@/lib/assets";
+import TextReveal from "@/components/TextReveal";
 
 const FILTERS = [
   { id: "all", label: "All" },
@@ -26,15 +27,22 @@ export default function ProjectsSection() {
     <section className="py-4">
       <div className="border-b border-white/[0.12] pb-6 mb-7 flex flex-col md:flex-row md:items-end justify-between gap-4">
         <div>
-          <span className="font-mono text-[11px] uppercase tracking-[0.16em] text-pink-300">
+          <span className="font-mono text-[11px] uppercase tracking-[0.16em] text-[#FDE047]">
             Deployed Work
           </span>
-          <h1 className="font-heading font-bold text-3xl sm:text-4xl mt-1 text-white tracking-tight">
-            Live Projects
-          </h1>
-          <p className="text-sm text-purple-200/80 mt-1">
-            End-to-end ML systems, deployed dashboards, and AI applications
-          </p>
+          <TextReveal
+            text="Live Projects"
+            variant="letter-focus"
+            as="h1"
+            className="font-heading font-bold text-3xl sm:text-4xl mt-1 text-white tracking-tight"
+          />
+          <TextReveal
+            text="End-to-end ML systems, deployed dashboards, and AI applications"
+            variant="blur-rise"
+            as="p"
+            delay={0.28}
+            className="text-sm text-purple-200/80 mt-1"
+          />
         </div>
 
         <div className="flex flex-wrap gap-1.5 bg-[#130829]/70 p-1 rounded-lg border border-white/10">
@@ -69,7 +77,7 @@ export default function ProjectsSection() {
         className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"
       >
         <AnimatePresence mode="popLayout">
-          {filtered.map((proj) => (
+          {filtered.map((proj, pIdx) => (
             <motion.article
               layout
               key={proj.id}
@@ -104,40 +112,64 @@ export default function ProjectsSection() {
               </div>
 
               <div className="p-5 flex-1 flex flex-col">
-                <div className="flex flex-wrap gap-1.5 mb-2.5">
+                <motion.div
+                  initial={{ opacity: 0, x: -16 }}
+                  whileInView={{ opacity: 1, x: 0 }}
+                  viewport={{ once: true, amount: "some" }}
+                  transition={{ duration: 0.9, ease: [0.19, 1, 0.22, 1] }}
+                  className="flex flex-wrap gap-1.5 mb-2.5"
+                >
                   {proj.tags.map((tag, i) => (
                     <span
                       key={tag}
                       className={`px-2 py-0.5 rounded font-mono text-[11px] font-medium ${
                         i === 0
-                          ? "bg-[#EC4899]/12 text-[#9D174D] border border-[#EC4899]/25"
-                          : "bg-[#130829]/[0.06] text-[#3B2266] border border-[#130829]/10"
+                          ? "bg-[#EC4899]/20 text-pink-200 border border-[#EC4899]/40"
+                          : "bg-white/[0.06] text-purple-200 border border-white/10"
                       }`}
                     >
                       {tag}
                     </span>
                   ))}
+                </motion.div>
+
+                <div style={{ perspective: "700px" }} className="flex-1 flex flex-col">
+                  {proj.title && (
+                    <motion.h3
+                      initial={{ opacity: 0, rotateX: 42, y: 18, filter: "blur(6px)" }}
+                      whileInView={{ opacity: 1, rotateX: 0, y: 0, filter: "blur(0px)" }}
+                      viewport={{ once: true, amount: "some" }}
+                      transition={{ duration: 1.2, ease: [0.19, 1, 0.22, 1] }}
+                      className="origin-bottom font-heading font-semibold text-base text-white mb-2 leading-snug"
+                    >
+                      {proj.title}
+                    </motion.h3>
+                  )}
+
+                  <motion.p
+                    initial={{ opacity: 0, y: 16, filter: "blur(6px)" }}
+                    whileInView={{ opacity: 1, y: 0, filter: "blur(0px)" }}
+                    viewport={{ once: true, amount: "some" }}
+                    transition={{ duration: 1.3, delay: 0.16, ease: [0.19, 1, 0.22, 1] }}
+                    className="text-xs sm:text-sm text-purple-100/85 leading-relaxed mb-4 flex-1"
+                  >
+                    {proj.desc}
+                  </motion.p>
                 </div>
 
-                {proj.title && (
-                  <h3 className="font-heading font-semibold text-base text-[#130829] mb-2 leading-snug">
-                    {proj.title}
-                  </h3>
-                )}
-
-                <p className="text-xs sm:text-sm text-[#2E1A4D] leading-relaxed mb-4 flex-1">
-                  {proj.desc}
-                </p>
-
                 {proj.metrics.length > 0 && (
-                  <div className="pt-3 border-t border-[#130829]/10 flex flex-wrap gap-1.5">
-                    {proj.metrics.map((m) => (
-                      <span
+                  <div className="pt-3 border-t border-white/10 flex flex-wrap gap-1.5">
+                    {proj.metrics.map((m, mIdx) => (
+                      <motion.span
                         key={m}
-                        className="px-2 py-0.5 rounded bg-[#130829]/[0.05] font-mono text-[11px] text-[#3B2266]"
+                        initial={{ opacity: 0, scale: 0.88, y: 10 }}
+                        whileInView={{ opacity: 1, scale: 1, y: 0 }}
+                        viewport={{ once: true, amount: "some" }}
+                        transition={{ duration: 0.85, delay: 0.25 + mIdx * 0.08, ease: [0.19, 1, 0.22, 1] }}
+                        className="px-2 py-0.5 rounded bg-white/[0.06] border border-white/10 font-mono text-[11px] text-[#FDE047]"
                       >
                         {m}
-                      </span>
+                      </motion.span>
                     ))}
                   </div>
                 )}

@@ -88,7 +88,7 @@ export const PROFILE = {
   photo: "/assets/images/profile_portrait_matched.png",
   orcidUrl: "https://orcid.org/0009-0001-9222-6620",
   credlyUrl: "https://credly.com/users/ganapathi-kakarla",
-  bio: "Currently pursuing a PGDM in AI & Data Science in Healthcare with a foundation in cardiovascular technology. Applying AI and analytics across Healthcare Operations, Supply Chain, Retail, and Finance—and looking for relevant roles in Health Informatics, Data, AI, Product Management, Business Development, and related domains.",
+  bio: "Currently pursuing a PGDM in AI & Data Science in Healthcare with a foundation in cardiovascular technology. Looking for relevant roles in Health Informatics, Data, AI, Product Management, Business Development, and related domains.",
   badges: ["9 Live Deployments", "40+ Certifications", "ORCID Researcher"],
 };
 
@@ -103,26 +103,61 @@ export const CAREER_HIGHLIGHTS = [
 
 export const SKILLS: SkillGroup[] = [
   {
+    "title": "Cardiac Care & Cardiovascular Diagnostics",
+    "bg": "/assets/images/unique/skill_cardiac_care.jpg",
+    "tags": [
+      "ECG",
+      "Echocardiography",
+      "TMT",
+      "Holter Monitoring",
+      "Cath Lab",
+      "Cardiac ICU (CICU)",
+      "Hemodynamic Monitoring"
+    ]
+  },
+  {
+    "title": "Healthcare AI & Informatics",
+    "bg": "/assets/images/unique/skill_healthcare_ai.jpg",
+    "tags": [
+      "EMR",
+      "EHR",
+      "RIS",
+      "PACS",
+      "DICOM",
+      "HL7",
+      "FHIR",
+      "CDA",
+      "ICD-10",
+      "SNOMED CT",
+      "LOINC",
+      "Clinical Analytics",
+      "Medical ML",
+      "Survival Analysis",
+      "Segmentation",
+      "Validation"
+    ]
+  },
+  {
     "title": "Programming & Data",
     "bg": "/assets/images/unique/skill_programming.jpg",
     "tags": [
       "Python",
       "R",
       "SQL",
-      "HTML",
-      "CSS",
-      "Excel",
       "PostgreSQL",
       "MongoDB",
-      "Cassandra"
+      "Cassandra",
+      "Excel",
+      "HTML",
+      "CSS"
     ]
   },
   {
     "title": "ML & Deep Learning",
     "bg": "/assets/images/unique/skill_ml_dl.jpg",
     "tags": [
-      "TensorFlow",
       "PyTorch",
+      "TensorFlow",
       "Keras",
       "Scikit-learn",
       "Regression",
@@ -155,15 +190,15 @@ export const SKILLS: SkillGroup[] = [
     "bg": "/assets/images/unique/skill_mlops.jpg",
     "tags": [
       "Docker",
-      "GitHub CI/CD",
       "FastAPI",
-      "Streamlit",
-      "Gradio",
       "Flask",
+      "ONNX",
+      "GitHub CI/CD",
       "Prometheus",
       "Grafana",
       "W&B",
-      "ONNX",
+      "Streamlit",
+      "Gradio",
       "AWS Basics",
       "GCP Basics",
       "Azure Basics"
@@ -178,28 +213,6 @@ export const SKILLS: SkillGroup[] = [
       "Plotly",
       "Figma",
       "Canva"
-    ]
-  },
-  {
-    "title": "Healthcare AI & Informatics",
-    "bg": "/assets/images/unique/skill_healthcare_ai.jpg",
-    "tags": [
-      "EMR",
-      "EHR",
-      "RIS",
-      "PACS",
-      "DICOM",
-      "HL7",
-      "FHIR",
-      "CDA",
-      "ICD-10",
-      "SNOMED CT",
-      "LOINC",
-      "Clinical Analytics",
-      "Medical ML",
-      "Survival Analysis",
-      "Segmentation",
-      "Validation"
     ]
   },
   {

@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import { Mail, Copy, Check, Lock } from "lucide-react";
 import { CAREER_HIGHLIGHTS, PROFILE } from "@/data/portfolio";
 import { asset } from "@/lib/assets";
+import TextReveal from "@/components/TextReveal";
 
 export default function ResumeRequestSection() {
   const [copied, setCopied] = useState(false);
@@ -40,66 +41,71 @@ export default function ResumeRequestSection() {
             className="absolute inset-0 w-full h-full object-cover opacity-20 pointer-events-none"
           />
           <div className="relative z-10 max-w-xl">
-            <div className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.16em] text-pink-300 mb-3">
+            <div className="inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.16em] text-[#FDE047] mb-3">
               <Lock className="w-3.5 h-3.5 text-[#EC4899]" />
               Private Document · On Request
             </div>
-            <h1 className="font-heading font-bold text-3xl sm:text-4xl text-white tracking-tight mb-3">
-              Request My Resume
-            </h1>
-            <p className="text-purple-200/85 text-sm sm:text-base leading-relaxed">
-              My full resume is shared privately via email. Send a quick note
-              with your name, organization, or role and I will reply promptly
-              with the latest PDF.
-            </p>
+            <TextReveal
+              text="Request My Resume"
+              variant="curtain-wipe"
+              as="h1"
+              className="font-heading font-bold text-3xl sm:text-4xl text-white tracking-tight mb-3"
+            />
+            <TextReveal
+              text="My full resume is shared privately via email. Send a quick note with your name, organization, or role and I will reply promptly with the latest PDF."
+              variant="blur-rise"
+              as="p"
+              delay={0.35}
+              className="text-purple-200/85 text-sm sm:text-base leading-relaxed"
+            />
           </div>
         </div>
 
-        <div className="bg-[#ECE7F6]/94 backdrop-blur-md p-8 sm:p-10">
+        <div className="bg-[#100F18]/95 backdrop-blur-md p-8 sm:p-10">
           <div className="flex flex-wrap items-center gap-3 mb-3">
             <a
               href={mailtoHref}
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-[#130829] text-white font-medium text-sm hover:bg-[#2E1065] transition-colors"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-[#EC4899] text-white font-medium text-sm hover:bg-[#DB2777] transition-colors"
             >
-              <Mail className="w-4 h-4 text-[#EC4899]" />
+              <Mail className="w-4 h-4 text-white" />
               Request via Email
             </a>
 
             <button
               onClick={handleCopy}
               type="button"
-              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-transparent border border-[#130829]/20 text-[#130829] font-medium text-sm hover:border-[#EC4899]/60 transition-colors"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-white/[0.06] border border-white/15 text-white font-medium text-sm hover:border-[#FDE047]/60 transition-colors"
             >
               {copied ? (
                 <>
-                  <Check className="w-4 h-4 text-emerald-700" />
+                  <Check className="w-4 h-4 text-emerald-400" />
                   Email Copied
                 </>
               ) : (
                 <>
-                  <Copy className="w-4 h-4 text-[#BE185D]" />
+                  <Copy className="w-4 h-4 text-[#FDE047]" />
                   Copy {PROFILE.email}
                 </>
               )}
             </button>
           </div>
 
-          <p className="font-mono text-xs text-[#5B4580] mb-8">
+          <p className="font-mono text-xs text-purple-200/75 mb-8">
             {copied
               ? `Copied ${PROFILE.email} to clipboard.`
               : "Direct response typically within 24 hours."}
           </p>
 
-          <div className="pt-6 border-t border-[#130829]/10 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
+          <div className="pt-6 border-t border-white/10 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
             {CAREER_HIGHLIGHTS.map((item) => (
               <div
                 key={item.label}
-                className="p-3.5 rounded-lg bg-[#130829]/[0.04] border border-[#130829]/10"
+                className="p-3.5 rounded-lg bg-white/[0.05] border border-white/10"
               >
-                <div className="font-heading font-bold text-xl text-[#130829]">
+                <div className="font-heading font-bold text-xl text-[#FDE047]">
                   {item.number}
                 </div>
-                <div className="text-[11px] font-medium text-[#3B2266] mt-0.5 leading-snug">
+                <div className="text-[11px] font-medium text-purple-200/85 mt-0.5 leading-snug">
                   {item.label}
                 </div>
               </div>

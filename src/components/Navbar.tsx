@@ -1,8 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X } from "lucide-react";
+import { Menu, X, Eye } from "lucide-react";
 import { PROFILE, SectionId } from "@/data/portfolio";
 
 const NAV_ITEMS: { id: SectionId; label: string }[] = [
@@ -21,6 +21,43 @@ interface NavbarProps {
 
 export default function Navbar({ activeSection, onSelectSection }: NavbarProps) {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [visitCount, setVisitCount] = useState<number | null>(null);
+
+  useEffect(() => {
+    // Exclude owner visits when ?owner=true or owner flag is saved in localStorage
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("owner") === "true") {
+      localStorage.setItem("gk_portfolio_owner", "1");
+    } else if (params.get("owner") === "false") {
+      localStorage.removeItem("gk_portfolio_owner");
+    }
+
+    const isOwner = localStorage.getItem("gk_portfolio_owner") === "1";
+    const alreadyCounted = sessionStorage.getItem("gk_session_counted") === "1";
+    const endpoint =
+      !isOwner && !alreadyCounted
+        ? "https://api.counterapi.dev/v1/ganapathi-kakarla-portfolio/visits/up"
+        : "https://api.counterapi.dev/v1/ganapathi-kakarla-portfolio/visits";
+
+    fetch(endpoint)
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (data && typeof data.count === "number") {
+          setVisitCount(data.count);
+          if (!isOwner) sessionStorage.setItem("gk_session_counted", "1");
+        }
+      })
+      .catch(() => {
+        const local = Number(localStorage.getItem("gk_local_visits") || "1");
+        if (!isOwner && !alreadyCounted) {
+          localStorage.setItem("gk_local_visits", String(local + 1));
+          sessionStorage.setItem("gk_session_counted", "1");
+          setVisitCount(local + 1);
+        } else {
+          setVisitCount(local);
+        }
+      });
+  }, []);
 
   const handleSelect = (id: SectionId) => {
     setMobileOpen(false);
@@ -31,19 +68,31 @@ export default function Navbar({ activeSection, onSelectSection }: NavbarProps) 
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-[#130829]/88 backdrop-blur-md border-b border-white/[0.08]">
       <nav className="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between gap-4">
-        <button
-          onClick={() => handleSelect("about")}
-          className="flex items-center gap-3 group text-left"
-        >
-          <span className="w-8 h-8 rounded-md bg-white/10 border border-white/15 text-white font-mono font-semibold text-xs grid place-items-center group-hover:border-pink-400/50 transition-colors">
-            {PROFILE.monogram}
-          </span>
-          <span className="font-heading font-medium text-sm text-white tracking-tight whitespace-nowrap">
-            {PROFILE.name}
-          </span>
-        </button>
+        <div className="flex items-center gap-3">
+          <button
+            onClick={() => handleSelect("about")}
+            className="flex items-center gap-3 group text-left"
+          >
+            <span className="w-8 h-8 rounded-md bg-white/10 border border-white/15 text-white font-mono font-semibold text-xs grid place-items-center group-hover:border-pink-400/50 transition-colors">
+              {PROFILE.monogram}
+            </span>
+            <span className="font-heading font-medium text-sm text-white tracking-tight whitespace-nowrap">
+              {PROFILE.name}
+            </span>
+          </button>
 
-        {/* Desktop Nav — Clean hairline underline active indicator */}
+          {visitCount !== null && (
+            <span
+              title="Portfolio visitor count (excludes owner)"
+              className="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white/[0.06] border border-white/10 font-mono text-[11px] text-[#FDE047]"
+            >
+              <Eye className="w-3 h-3 text-[#EC4899]" />
+              {visitCount.toLocaleString()} visits
+            </span>
+          )}
+        </div>
+
+        {/* Desktop Nav */}
         <ul className="hidden md:flex items-center gap-1">
           {NAV_ITEMS.map((item) => {
             const isActive = activeSection === item.id;
