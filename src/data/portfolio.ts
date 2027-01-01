@@ -568,14 +568,14 @@ export const PRO_CERTS: ProCertItem[] = [
     "issuer": "Google",
     "name": "Project Management",
     "sub": "Professional Certificate",
-    "detail": "7 courses · Dec 2026 · Coursera",
+    "detail": "7 courses · Coursera",
     "link": "/Certifications/Professional_certifications/Coursera L7R9W4YRTMM1.pdf"
   },
   {
     "issuer": "Johns Hopkins",
     "name": "Health Informatics",
     "sub": "Specialization",
-    "detail": "5 courses · Jan 2027 · Coursera",
+    "detail": "5 courses · Coursera",
     "link": "/Certifications/Professional_certifications/Coursera T9V7VWAYNUSL.pdf"
   }
 ];
