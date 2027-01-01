@@ -478,31 +478,17 @@ export const INTERNSHIPS: InternshipItem[] = [
 
 export const RESEARCH_PAPERS: ResearchItem[] = [
   {
-    "id": "paper-ecb",
-    "journal": "Indian Journal of Computer Science and Technology",
-    "date": "July 2026",
-    "title": "Customer Engagement, Product Utilization, and Retention Analytics in European Banking: A Multi-Dimensional Churn Intelligence Framework",
-    "abstract": "Developed a comprehensive churn intelligence framework across 10,000 European banking records. Key innovation: the Relationship Strength Index (RSI) — a custom metric quantifying churn risk up to 30.5% with a 59-feature data pipeline.",
-    "link": "https://doi.org/10.59256/indjcst.20260502090",
-    "linkLabel": "DOI: 10.59256/indjcst.20260502090",
+    "id": "paper-uac",
+    "journal": "RS Publication / Zenodo",
+    "date": "February 2026",
+    "title": "Quantifying Operational Flow and Placement Bottlenecks in a Multi-Stage Child Welfare Program: Analytical Evidence from 1,084 Days of Daily Census Records",
+    "abstract": "Rigorous operational analysis of child welfare program placement bottlenecks using 1,084 days of daily census records — quantifying flow inefficiencies and identifying intervention points to improve discharge rates.",
+    "link": "https://doi.org/10.5281/ZENODO.18723845",
+    "linkLabel": "DOI: 10.5281/ZENODO.18723845",
     "domains": [
-      "Banking Analytics",
-      "Churn Prediction",
-      "Feature Engineering"
-    ]
-  },
-  {
-    "id": "paper-coffee",
-    "journal": "Journal of Universal Applied Research",
-    "date": "April 2026",
-    "title": "Product Optimization and Revenue Contribution Analysis: A Data-Driven Framework for the Specialty Coffee Retail Industry — Afficionado Coffee Roasters Multi-Store Product Portfolio Study",
-    "abstract": "Applied Pareto classification and efficiency scoring methodology to multi-store transactional data revealing concentration of 79% of revenue in 42 SKUs, providing a replicable retail analytics framework.",
-    "link": "https://universalappliedresearch.com/index.php/JUAR/article/view/5",
-    "linkLabel": "View Publication",
-    "domains": [
-      "Retail Analytics",
-      "Pareto Analysis",
-      "Product Portfolio"
+      "Healthcare Operations",
+      "Child Welfare",
+      "Time Series"
     ]
   },
   {
@@ -520,17 +506,31 @@ export const RESEARCH_PAPERS: ResearchItem[] = [
     ]
   },
   {
-    "id": "paper-uac",
-    "journal": "RS Publication / Zenodo",
-    "date": "February 2026",
-    "title": "Quantifying Operational Flow and Placement Bottlenecks in a Multi-Stage Child Welfare Program: Analytical Evidence from 1,084 Days of Daily Census Records",
-    "abstract": "Rigorous operational analysis of child welfare program placement bottlenecks using 1,084 days of daily census records — quantifying flow inefficiencies and identifying intervention points to improve discharge rates.",
-    "link": "https://doi.org/10.5281/ZENODO.18723845",
-    "linkLabel": "DOI: 10.5281/ZENODO.18723845",
+    "id": "paper-coffee",
+    "journal": "Journal of Universal Applied Research",
+    "date": "April 2026",
+    "title": "Product Optimization and Revenue Contribution Analysis: A Data-Driven Framework for the Specialty Coffee Retail Industry — Afficionado Coffee Roasters Multi-Store Product Portfolio Study",
+    "abstract": "Applied Pareto classification and efficiency scoring methodology to multi-store transactional data revealing concentration of 79% of revenue in 42 SKUs, providing a replicable retail analytics framework.",
+    "link": "https://universalappliedresearch.com/index.php/JUAR/article/view/5",
+    "linkLabel": "View Publication",
     "domains": [
-      "Healthcare Operations",
-      "Child Welfare",
-      "Time Series"
+      "Retail Analytics",
+      "Pareto Analysis",
+      "Product Portfolio"
+    ]
+  },
+  {
+    "id": "paper-ecb",
+    "journal": "Indian Journal of Computer Science and Technology",
+    "date": "July 2026",
+    "title": "Customer Engagement, Product Utilization, and Retention Analytics in European Banking: A Multi-Dimensional Churn Intelligence Framework",
+    "abstract": "Developed a comprehensive churn intelligence framework across 10,000 European banking records. Key innovation: the Relationship Strength Index (RSI) — a custom metric quantifying churn risk up to 30.5% with a 59-feature data pipeline.",
+    "link": "https://doi.org/10.59256/indjcst.20260502090",
+    "linkLabel": "DOI: 10.59256/indjcst.20260502090",
+    "domains": [
+      "Banking Analytics",
+      "Churn Prediction",
+      "Feature Engineering"
     ]
   }
 ];

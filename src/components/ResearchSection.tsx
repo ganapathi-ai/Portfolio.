@@ -23,8 +23,8 @@ export default function ResearchSection() {
               Published Research
             </h1>
             <p className="text-xs sm:text-sm text-purple-200/85 leading-relaxed mb-5">
-              Peer-reviewed publications across Healthcare AI, Computer Vision,
-              preventive clinical analytics, and deep learning architectures.
+              Peer-reviewed publications across Healthcare Operations, Supply
+              Chain Analytics, Retail Optimization, and Finance.
             </p>
 
             <div className="space-y-2 mb-5 text-xs font-mono text-purple-100">
@@ -32,7 +32,7 @@ export default function ResearchSection() {
                 4 Peer-Reviewed Papers
               </div>
               <div className="px-3 py-2 rounded-md bg-white/[0.06] border border-white/10">
-                Clinical &amp; Biomedical AI Focus
+                Healthcare Ops · Supply Chain · Retail · Finance
               </div>
             </div>
 
