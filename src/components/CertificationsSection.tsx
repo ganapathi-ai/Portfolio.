@@ -32,7 +32,7 @@ export default function CertificationsSection() {
         </a>
       </div>
 
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-6">
         {PRO_CERTS.map((cert, idx) => (
           <motion.div
             key={cert.name}
