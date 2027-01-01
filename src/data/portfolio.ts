@@ -88,7 +88,7 @@ export const PROFILE = {
   photo: "/assets/images/profile_portrait_matched.png",
   orcidUrl: "https://orcid.org/0009-0001-9222-6620",
   credlyUrl: "https://credly.com/users/ganapathi-kakarla",
-  bio: "Currently pursuing a PGDM in AI & Data Science in Healthcare with a foundation in cardiovascular technology. Looking for relevant roles across Health Informatics, Data, AI, Product Management, Business Development, and related domains.",
+  bio: "Currently pursuing a PGDM in AI & Data Science in Healthcare with a foundation in cardiovascular technology. Applying AI and analytics across Healthcare Operations, Supply Chain, Retail, and Finance—and looking for relevant roles in Health Informatics, Data, AI, Product Management, Business Development, and related domains.",
   badges: ["9 Live Deployments", "40+ Certifications", "ORCID Researcher"],
 };
 
