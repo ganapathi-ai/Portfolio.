@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Ganapathi Kakarla — Data Scientist & AI Engineer",
+  title: "Ganapathi Kakarla — Portfolio",
   description:
-    "Professional portfolio of Ganapathi Kakarla — Data Scientist & AI Engineer with healthcare expertise. Published researcher, certified in AI/ML with live deployed projects.",
+    "Portfolio of Ganapathi Kakarla — PGDM in AI & Data Science in Healthcare, Health Informatics, Data, AI, Product & Business Development.",
 };
 
 export default function RootLayout({

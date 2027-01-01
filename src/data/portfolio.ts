@@ -80,15 +80,15 @@ export interface CertGroup {
 export const PROFILE = {
   name: "Ganapathi Kakarla",
   monogram: "GK",
-  title: "Data Scientist & AI Engineer",
-  subtitle: "PGDM in AI & Data Science in Healthcare · Open to Relevant Roles",
+  title: "Ganapathi Kakarla",
+  subtitle: "PGDM in AI & Data Science in Healthcare · Cardiovascular Technology",
   email: "kakarlagana18@gmail.com",
   phone: "+91-6303961797",
   location: "Bangalore, India",
   photo: "/assets/images/profile_portrait_matched.png",
   orcidUrl: "https://orcid.org/0009-0001-9222-6620",
   credlyUrl: "https://credly.com/users/ganapathi-kakarla",
-  bio: "Currently pursuing a PGDM in AI & Data Science in Healthcare with a foundation in cardiovascular technology. Looking for relevant roles across Healthcare AI, Data Science, ML Engineering, Product Management, and Business Development.",
+  bio: "Currently pursuing a PGDM in AI & Data Science in Healthcare with a foundation in cardiovascular technology. Looking for relevant roles across Health Informatics, Data, AI, Product Management, Business Development, and related domains.",
   badges: ["9 Live Deployments", "40+ Certifications", "ORCID Researcher"],
 };
 
@@ -181,9 +181,20 @@ export const SKILLS: SkillGroup[] = [
     ]
   },
   {
-    "title": "Healthcare AI",
+    "title": "Healthcare AI & Informatics",
     "bg": "/assets/images/unique/skill_healthcare_ai.jpg",
     "tags": [
+      "EMR",
+      "EHR",
+      "RIS",
+      "PACS",
+      "DICOM",
+      "HL7",
+      "FHIR",
+      "CDA",
+      "ICD-10",
+      "SNOMED CT",
+      "LOINC",
       "Clinical Analytics",
       "Medical ML",
       "Survival Analysis",

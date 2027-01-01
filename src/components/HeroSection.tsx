@@ -29,15 +29,14 @@ export default function HeroSection() {
               variants={fadeUp}
               className="font-mono text-xs uppercase tracking-[0.18em] text-pink-300/90 mb-4"
             >
-              Ganapathi Kakarla · Portfolio
+              Portfolio · Bangalore, India
             </motion.p>
 
             <motion.h1
               variants={fadeUp}
               className="font-heading font-bold text-4xl sm:text-5xl lg:text-[3.4rem] leading-[1.08] tracking-tight text-white mb-4"
             >
-              Data Scientist <br />
-              <span className="text-gradient-arctic">&amp; AI Engineer</span>
+              Ganapathi <span className="text-gradient-arctic">Kakarla</span>
             </motion.h1>
 
             <motion.p
